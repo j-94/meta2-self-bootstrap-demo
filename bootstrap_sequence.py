@@ -28,7 +28,7 @@ class BootstrapOrchestrator:
         self.base_url = os.getenv("META2_BASE_URL", "http://127.0.0.1:8080")
         self.api_key = os.getenv("ORCH_API_KEY", "change-me")
         self.output_dir = Path(os.getenv("OUTPUT_DIR", "./generated"))
-        self.max_level = int(os.getenv("BOOTSTRAP_LEVEL", "6"))
+        self.max_level = int(os.getenv("BOOTSTRAP_LEVEL", "10"))
         
         # Create output directories
         self.output_dir.mkdir(exist_ok=True)
@@ -130,6 +130,10 @@ class BootstrapOrchestrator:
             (4, "Documentation Creation", "Auto-generate comprehensive API docs", "04_doc_creation"),
             (5, "Test Suite Generation", "Create exhaustive test coverage", "05_test_generation"),
             (6, "Infrastructure Automation", "Generate deployment and monitoring configs", "06_infrastructure"),
+            (7, "Self-Optimization", "Analyze and optimize own performance and algorithms", "07_self_optimization"),
+            (8, "Capability Expansion", "Expand API surface based on usage patterns", "08_capability_expansion"),
+            (9, "Ecosystem Integration", "Build comprehensive ecosystem and integrations", "09_ecosystem_integration"),
+            (10, "Meta-Meta Programming", "Improve improvement processes - achieve transcendence", "10_meta_meta_programming"),
         ]
         
         # Execute each level up to max_level
